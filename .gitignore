@@ -1,5 +1,5 @@
-# Создано https://www.toptal.com/developers/gitignore/api/wintersmith,windows,microsoftoffice
-# Редактировать на https://www.toptal.com/developers/gitignore?templates=wintersmith,windows,microsoftoffice
+# Создано https://www.toptal.com/developers/gitignore/api/visualstudio,windows,microsoftoffice
+# Редактировать на https://www.toptal.com/developers/gitignore?templates=visualstudio,windows,microsoftoffice
 
 ### MicrosoftOffice ###
 *.tmp
@@ -8,7 +8,7 @@
 ~$*.doc*
 
 # Файл автоматического резервного копирования Word
-Резервная копия *.doc*
+Backup of *.doc*
 
 # Временные файлы Excel
 ~$*.xls*
@@ -48,34 +48,23 @@ $RECYCLE.BIN/
 # Ярлыки Windows
 *.lnk
 
-### Wintersmith ###
-contents/
-node_modules/
-plugins/
-templates/
-config.json
-package.json
-
-# Создано https://www.toptal.com/developers/gitignore/api/visualstudio
-# Редактировать на https://www.toptal.com/developers/gitignore?templates=visualstudio
-
 ### VisualStudio ###
 ## Игнорировать временные файлы Visual Studio, результаты сборки и
 ## файлы, созданные популярными надстройками Visual Studio.
 ##
-## Получить последнюю версию с https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
+## Последние версии можно найти по адресу https://github.com/github/gitignore/blob/main/VisualStudio.gitignore
 
-# Файлы, относящиеся к пользователю
+# Файлы, специфичные для пользователя
 *.rsuser
 *.suo
 *.user
 *.userosscache
 *.sln.docstates
 
-# Файлы, относящиеся к пользователю (MonoDevelop/Xamarin Studio)
+# Файлы, специфичные для пользователя (MonoDevelop/Xamarin Studio)
 *.userprefs
 
-# Файлы, автоматически сгенерированные Mono
+# Файлы, автоматически создаваемые Mono
 mono_crash.*
 
 # Результаты сборки
@@ -96,7 +85,7 @@ bld/
 
 # Каталог кэша и параметров Visual Studio 2015/2017
 .vs/
-# Раскомментируйте, если у вас есть задачи, создающие статические файлы проекта в wwwroot
+# Раскомментируйте, если у вас есть задачи, которые создают статические файлы проекта в wwwroot
 #wwwroot/
 
 # Автоматически сгенерированные файлы Visual Studio 2017
@@ -116,7 +105,7 @@ nunit-*.xml
 [Rr]eleasePS/
 dlldata.c
 
-# Результаты тестирования
+# Результаты бенчмарка
 BenchmarkDotNet.Artifacts/
 
 # .NET Core
@@ -127,28 +116,27 @@ artifacts/
 # ASP.NET Scaffolding
 ScaffoldingReadMe.txt
 
-# StyleCop
+# СтильНая одежда
 StyleCopReport.xml
 
-# Файлы, созданные Visual Studio
-*_i.c
-*_p.c
-*_h.h
-*.ilk
-*.meta
-*.obj
-*.iobj
-*.pch
+# Файлы, созданные Visual Studio 
+* _i.c 
+* _p.c 
+* _h.h 
+* .подобный 
+*.meta 
+*.obj 
+*.iobj 
+*.pch 
 *.pdb
-*.ipdb
+*.ipdb 
 *.pgc
-*.pgd
+*.pgd 
 *.rsp
-*.sbr
+*.sbr 
 *.tlb
-*.tli
-*.tlh
-*.tmp
+*.tli 
+*.tlh 
 *.tmp_proj
 *_wpftmp.csproj
 *.log
@@ -183,7 +171,7 @@ ipch/
 # Файлы трассировки Visual Studio
 *.e2e
 
-# Локальная рабочая область TFS 2012
+# Локальное рабочее пространство TFS 2012
 $tf/
 
 # Guidance Automation Toolkit
@@ -209,7 +197,7 @@ coverage*.json
 coverage*.xml
 coverage*.info
 
-# Результаты покрытия кода в Visual Studio
+# Результаты анализа покрытия кода в Visual Studio
 *.coverage
 *.coveragexml
 
@@ -228,7 +216,7 @@ AutoTest.Net/
 # Выходная папка Installshield
 [Ee]xpress/
 
-# DocProject — это надстройка для создания документации
+# DocProject — надстройка для создания документации
 DocProject/buildhelp/
 DocProject/Help/*.HxT
 DocProject/Help/*.HxC
@@ -249,8 +237,8 @@ publish/
 *.pubxml
 *.publishproj
 
-# Настройки публикации веб-приложения Microsoft Azure. Закомментируйте следующую строку, если хотите
-# проверить настройки публикации веб-приложения Azure, но конфиденциальная информация, содержащаяся
+# Параметры публикации веб-приложения Microsoft Azure. Закомментируйте следующую строку, если хотите
+# проверить параметры публикации веб-приложения Azure, но конфиденциальная информация, содержащаяся
 # в этих скриптах, будет незашифрованной
 PublishScripts/
 
@@ -260,11 +248,11 @@ PublishScripts/
 *.snupkg
 # Папку packages можно игнорировать из-за восстановления пакетов
 **/[Pp]ackages/*
-# кроме build/, которая используется в качестве цели MSBuild.
+# кроме папки build/, которая используется в качестве цели MSBuild.
 !**/[Pp]ackages/build/
-# Раскомментируйте при необходимости, но обычно она создается заново при необходимости
+# Раскомментируйте при необходимости, но обычно этот файл создается заново при необходимости
 #!**/[Pp]ackages/repositories.config
-# В файлах project.json NuGet версии 3 появляется больше файлов, которые можно игнорировать
+# Файлы project.json в NuGet v3 создают больше файлов, которые можно игнорировать
 *.nuget.props
 *.nuget.targets
 
@@ -302,7 +290,7 @@ ClientBin/
 *.publishsettings
 orleans.codegen.cs
 
-# Включение файлов со строгим именем может представлять угрозу безопасности
+# Включение файлов строгого имени может представлять угрозу безопасности
 # (https://github.com/github/gitignore/pull/2483#issue-259490424)
 #*.snk
 
@@ -313,7 +301,7 @@ orleans.codegen.cs
 # Проекты RIA/Silverlight
 Generated_Code/
 
-# Файлы резервных копий и отчетов, созданные при преобразовании старого файла проекта
+# Файлы резервных копий и отчетов при преобразовании старого файла проекта
 # в более новую версию Visual Studio. Файлы резервных копий не нужны,
 # потому что у нас есть git ;-)
 _UpgradeReport_Files/
@@ -359,7 +347,7 @@ node_modules/
 # Автоматически сгенерированный файл проекта Visual Studio 6 (содержит информацию о том, какие файлы были открыты и т. д.)
 *.vbp
 
-# Файл рабочей области и проекта Visual Studio 6 (рабочие файлы проекта, содержащие файлы для включения в проект)
+# Рабочая область и файл проекта Visual Studio 6 (рабочие файлы проекта, содержащие файлы для включения в проект)
 *.dsw
 *.dsp
 
@@ -380,14 +368,14 @@ paket-files/
 # FAKE - F# Make
 .fake/
 
-# Персональные настройки CodeRush
+# Личные настройки CodeRush
 .cr/personal
 
 # Python Tools for Visual Studio (PTVS)
 __pycache__/
 *.pyc
 
-# Cake — раскомментируйте, если используете его
+# Cake - Раскомментируйте, если используете его
 # tools/**
 # !tools/packages.config
 
@@ -430,7 +418,7 @@ healthchecksdb
 # Папка резервного копирования для инструмента Package Reference Convert в Visual Studio 2017
 MigrationBackup/
 
-# Рабочая папка Ionide (кроссплатформенных инструментов F# для VS Code)
+# Рабочая папка Ionide (кроссплатформенные инструменты F# для VS Code)
 .ionide/
 
 # Fody — автоматически сгенерированная XML-схема
@@ -448,11 +436,6 @@ FodyWeavers.xsd
 .history/
 
 # Файлы установщика Windows из результатов сборки
-*.cab
-*.msi
-*.msix
-*.msm
-*.msp
 
 # JetBrains Rider
 *.sln.iml
@@ -460,6 +443,4 @@ FodyWeavers.xsd
 ### VisualStudio Patch ###
 # Дополнительные файлы, созданные Visual Studio
 
-# Конец https://www.toptal.com/developers/gitignore/api/visualstudio
-
-# Конец https://www.toptal.com/developers/gitignore/api/wintersmith,windows,microsoftoffice
+# Конец https://www.toptal.com/developers/gitignore/api/visualstudio,windows,microsoftoffice
